@@ -7,12 +7,9 @@ import dev.ryanhcode.sable.companion.math.JOMLConversion;
 import net.minecraft.core.Direction;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.block.state.properties.EnumProperty;
 import org.jetbrains.annotations.NotNull;
 import org.joml.Vector3dc;
-import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.Shadow;
 
 import static com.mumu17.copycat_wing.Copycat_wing.copycat_wing$getNormal;
 
