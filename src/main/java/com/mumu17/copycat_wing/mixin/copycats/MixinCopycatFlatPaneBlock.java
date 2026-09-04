@@ -20,12 +20,17 @@ public class MixinCopycatFlatPaneBlock implements BlockSubLevelLiftProvider, Blo
         try {
             return copycat_wing$getNormal(blockState);
         } catch (Exception e) {
-            return Direction.NORTH;
+            return Direction.UP;
         }
     }
 
     @Override
     public Vector3dc getCenterOfMass(final BlockGetter blockGetter, final BlockState state) {
         return JOMLConversion.HALF;
+    }
+
+    @Override
+    public float sable$getLiftScalar() {
+        return 0.475F;
     }
 }

@@ -6,6 +6,11 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "MixinBearingContraption",
+    "MixinBlockSubLevelLiftProvider",
+    "MixinCCCopycatBlock",
+    "MixinCCWaterloggedCopycatBlock",
+    "MixinCopycatBlock",
+    "MixinWaterloggedCopycatBlock",
     "copycats.MixinCopycatBeamBlock",
     "copycats.MixinCopycatFlatPaneBlock",
     "copycats.MixinCopycatHalfLayerBlock",
@@ -25,8 +30,5 @@
   ],
   "injectors": {
     "defaultRequire": 1
-  },
-  "overwrites": {
-    "requireAnnotations": true
   }
 }

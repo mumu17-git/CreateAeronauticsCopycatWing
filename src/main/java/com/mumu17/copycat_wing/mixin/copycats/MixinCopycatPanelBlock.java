@@ -19,7 +19,7 @@ public class MixinCopycatPanelBlock implements BlockSubLevelLiftProvider, BlockS
         try {
             return blockState.getValue(BlockStateProperties.FACING).getOpposite();
         } catch (Exception e) {
-            return Direction.NORTH;
+            return Direction.UP;
         }
     }
 

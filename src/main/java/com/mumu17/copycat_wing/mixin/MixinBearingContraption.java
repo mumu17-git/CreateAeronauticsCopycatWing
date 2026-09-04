@@ -1,6 +1,5 @@
 package com.mumu17.copycat_wing.mixin;
 
-import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import com.llamalad7.mixinextras.sugar.Local;
 import com.simibubi.create.content.contraptions.bearing.BearingContraption;
 import net.minecraft.world.level.block.entity.BlockEntity;

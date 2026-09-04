@@ -19,7 +19,7 @@ public class MixinCopycatStepBlock implements BlockSubLevelLiftProvider, BlockSu
         try {
             return blockState.getValue(BlockStateProperties.FACING).getOpposite();
         } catch (Exception e) {
-            return Direction.NORTH;
+            return Direction.UP;
         }
     }
 

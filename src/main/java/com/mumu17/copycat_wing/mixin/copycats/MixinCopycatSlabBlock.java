@@ -20,7 +20,7 @@ public class MixinCopycatSlabBlock implements BlockSubLevelLiftProvider, BlockSu
         try {
             return copycat_wing$getNormal(blockState);
         } catch (Exception e) {
-            return Direction.NORTH;
+            return Direction.UP;
         }
     }
 
