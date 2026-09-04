@@ -14,7 +14,7 @@ public class Copycat_wing {
     // Define mod id in a common place for everything to reference
     public static final String MODID = "copycat_wing";
     // Directly reference a slf4j logger
-    public static final Logger LOGGER = LogUtils.getLogger();
+    private static final Logger LOGGER = LogUtils.getLogger();
 
     public static final BooleanProperty COPYCAT_WING$LIFT_ENABLED = BooleanProperty.create("lift_enabled");
 
