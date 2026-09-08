@@ -133,6 +133,7 @@ dependencies {
     implementation files("libs/dev.ryanhcode.offroad.offroad-neoforge-1.21.1-1.2.1.jar")
     implementation files("libs/dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.2.1.jar")
     implementation files("libs/sable-companion-common-1.21.1-1.6.0.jar")
+    implementation files("libs/ponder-neoforge-1.0.82+mc1.21.1.jar")
     implementation "curse.maven:jei-238222:7420587"
 }
 
